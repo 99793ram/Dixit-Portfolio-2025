@@ -43,7 +43,7 @@ const Index = () => {
       <footer className="py-8 border-t border-border">
         <div className="container mx-auto px-4 text-center">
           <p className="text-muted-foreground">
-            © 2025 Dixit Ramani. Built with React, TypeScript, and Tailwind CSS.
+            © 2026 Dixit Ramani. Built with React, TypeScript, and Tailwind CSS.
           </p>
         </div>
       </footer>
